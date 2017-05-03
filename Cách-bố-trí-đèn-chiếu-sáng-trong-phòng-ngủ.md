@@ -1,0 +1,4 @@
+Phòng ngủ là nơi thư giãn, giúp chúng ta có những giấc ngủ sâu sau một ngày làm việc vất vả.  Song song với việc bố trí đèn chiếu sáng, cần phải lắp thêm đèn ngủ để thuận tiện khi đi ngủ hay mỗi khi thức dậy trong đêm.
+![đèn led chiếu sáng phòng ngủ](https://2.bp.blogspot.com/-etebWI3ANCo/WMZFbghs7RI/AAAAAAAABG0/0YiQYx6Ei7snBQLcZWnk5hsGIm8ELZl6wCLcB/s320/den-led-phong-ngu.jpg)
+Trong thiết kế tổng thể ngôi nhà, phòng ngủ là nơi cần ánh sáng êm dịu. Không lên để nhiều cửa sổ. Lên lắp loại [đèn LED](https://denledsunky.blogspot.com/) chiếu sáng dịu nhẹ như các loại đèn ánh sáng xanh, vàng. Ngoài đèn chiếu sáng ta cũng lên lắp thêm đèn ngủ, bởi ta có thể thức dậy trong đêm, như vậy đèn chiếu sáng có thể gây chói mắt, khó chịu và có thể làm bạn mất giấc ngủ. Lên chọn loại đèn ngủ có ánh sáng âm, tạo cảm giác thư giãn trước khi đi ngủ cũng như khi thức dậy.
+Có thể tham khảo một số mẫu đèn led trang trí cho căn phòng ngủ của bạn tại đây!
